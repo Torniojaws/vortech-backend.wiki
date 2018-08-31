@@ -10,8 +10,8 @@ What you tell is:
 An **Inventory** lists where the Ansible commands will be run in. It could be used to deploy to multiple servers (server1.myhost.com, server2.myhost.com, etc) all at once. You also define the `group` in the inventory file. The group can be used to define an environment, eg.
 ```
 # file: deploy/inventories/dev
-[development]
-localhost
+[development]  <-- This is the group
+localhost  <-- The URI that will be updated by Ansible
 ```
 This would automatically read whatever is defined in `group_vars/development[.yml]`, where in turn you can define group-specific variables. The variables can then be used to control the flow in the playbooks, for example to only run a certain play in `production` or `development`.
 ```
