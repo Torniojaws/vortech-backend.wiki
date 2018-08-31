@@ -25,3 +25,4 @@ tasks:
   - shell: echo "This only runs in production"
     when: env == "prod"
 ```
+There is also `host_vars` which have higher priority than `group_vars`, and they apply to specific hosts (URIs).
