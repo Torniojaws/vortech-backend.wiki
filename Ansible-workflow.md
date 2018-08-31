@@ -1,4 +1,5 @@
 When you launch Ansible, it is for example with:
+
 `ansible-playbook deploy/site.yml -i deploy/inventory/dev --connection=local`
 
 What you tell is:
