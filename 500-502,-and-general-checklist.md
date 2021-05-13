@@ -5,6 +5,8 @@ If you start to get 500/502 from it, go through these first:
 
 If uWSGI logs say something like "Cannot import/find Flask", might need to do these steps:
 
+1. Make sure Python 3.6+ is installed and default `update-alternatives --install /usr/bin/python python /usr/bin/python3.6 1`
+2. Make sure uWSGI uses Python 3.6+
 ```
 wget https://projects.unbit.it/downloads/uwsgi-latest.tar.gz
 tar -xvzf uwsgi-latest.tar.gz
